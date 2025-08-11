@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Updated CSS Grid</title>
+  <style>
+    table {
+    font-size: 30px;
+  }
+    body{
+        background-color:lightblue;
+    }
+    @media screen and (max-width:600px){
+        body {
+            background-color:pink;
+        }
+    }
+    @media screen and (min-width: 601px) and (max-width: 1024px) {
+    table {
+    font-size: 20px;
+    border-collapse: collapse;
+  }
+}
+
+    /* *{
+        box-sizing:border-box;
+        padding:0;
+        margin:0;
+    }
+
+    .container {
+      height: 80vh;
+      border: 10px solid green;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+      grid-auto-rows: minmax(100px, auto);
+      gap: 10px;
+      padding: 10px;
+      box-sizing: border-box;
+      background-color: #fff;
+    }
+
+    .box {
+      border: 2px solid black;
+      padding: 20px;
+      text-align: center;
+      background-color: #f0f0f0;
+      font-weight: bold;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    } */
+  </style>
+</head>
+<body>
+    <table border="1">
+            <thead>
+                <tr>
+                    <th>Country</th>
+                    <th>Best Time to Visit</th>
+                    <th>Language</th>
+                </tr>
+                <tr>
+                    <td>India</td>
+                    <td>September-November</td>
+                    <td>Hindi</td>
+                </tr>
+                <tr>
+                    <td>Paris</td>
+                    <td>September-November</td>
+                    <td>French</td>
+                </tr>
+                <tr>
+                    <td>Korea</td>
+                    <td>January-March</td>
+                    <td>Korean</td>
+                </tr>
+            </thead>
+        </table>
+</body>
+
+</html>
